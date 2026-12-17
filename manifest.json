@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Chart S/R & Candlestick Patterns",
+  "version": "1.0.0",
+  "description": "Automatically draws support / resistance lines and marks candlestick patterns on TradingView stock charts.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.tradingview.com/*"],
+      "js": ["core.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "S/R & Patterns settings",
+    "default_popup": "popup.html"
+  }
+}

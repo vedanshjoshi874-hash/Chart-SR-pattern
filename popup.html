@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body{width:270px;margin:0;padding:12px;font:13px -apple-system,"Segoe UI",Roboto,sans-serif;color:#222}
+  h1{font-size:14px;margin:0 0 8px}
+  label{display:flex;align-items:center;justify-content:space-between;margin:6px 0}
+  input[type=number]{width:52px}
+  input[type=color]{width:40px;height:22px;padding:0;border:1px solid #bbb}
+  hr{border:0;border-top:1px solid #ddd;margin:8px 0}
+  small{color:#666;display:block;margin-top:6px;line-height:1.35}
+</style>
+</head>
+<body>
+  <h1>Chart S/R &amp; Candlestick Patterns</h1>
+  <label>Extension on <input type="checkbox" id="enabled"></label>
+  <label>Support / resistance lines <input type="checkbox" id="showSR"></label>
+  <label>Candlestick patterns <input type="checkbox" id="showPatterns"></label>
+  <label>Patterns only at S/R levels <input type="checkbox" id="nearSROnly"></label>
+  <hr>
+  <label>Max lines <input type="number" id="maxLines" min="1" max="15"></label>
+  <label>Min touches <input type="number" id="minTouches" min="1" max="6"></label>
+  <label>Swing size (bars) <input type="number" id="pivotBars" min="2" max="10"></label>
+  <hr>
+  <label>Support colour <input type="color" id="supportColor"></label>
+  <label>Resistance colour <input type="color" id="resistanceColor"></label>
+  <label>Bullish candle colour <input type="color" id="upColor"></label>
+  <label>Bearish candle colour <input type="color" id="downColor"></label>
+  <small>Candle colours must match your chart's candle colours (TradingView defaults are pre-set).</small>
+  <script src="popup.js"></script>
+</body>
+</html>
