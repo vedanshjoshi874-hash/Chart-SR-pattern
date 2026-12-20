@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Chart S/R & Pattern Finder",
+  "version": "2.0.0",
+  "description": "Click the icon to mark key support / resistance and detect candlestick and chart patterns (head & shoulders, cup & handle, triangles, flags ...) on TradingView charts.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["*://*.tradingview.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["*://*.tradingview.com/*"],
+      "js": ["core.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_title": "Click: show / hide S/R & patterns" },
+  "options_ui": { "page": "options.html", "open_in_tab": false }
+}
